@@ -1,0 +1,5 @@
+/Users/adhamguindy/Projects/oop session 1 rita/oop session 1 rita/obj/Debug/net7.0/oop session 1 rita.csproj.AssemblyReference.cache
+/Users/adhamguindy/Projects/oop session 1 rita/oop session 1 rita/obj/Debug/net7.0/oop session 1 rita.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adhamguindy/Projects/oop session 1 rita/oop session 1 rita/obj/Debug/net7.0/oop session 1 rita.AssemblyInfoInputs.cache
+/Users/adhamguindy/Projects/oop session 1 rita/oop session 1 rita/obj/Debug/net7.0/oop session 1 rita.AssemblyInfo.cs
+/Users/adhamguindy/Projects/oop session 1 rita/oop session 1 rita/obj/Debug/net7.0/oop session 1 rita.csproj.CoreCompileInputs.cache
